@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Choose Template</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+
+    <div class="container">
+        <h2 class="text-center my-4">Choose Template</h2>
+
+        <div class="row text-center">
+            <div class="col-md-4">
+                <div class="card p-3 template1" onclick="loadTemplate('simple')">Simple</div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 template2" onclick="loadTemplate('advance')">Advance</div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3 template3" onclick="loadTemplate('pro')">Pro</div>
+            </div>
+        </div>
+
+        <div id="pdfArea">
+            <div id="resume" class="card mt-3"></div>
+        </div>
+
+        <div class="d-flex gap-2 mt-3" style="padding-left: 50px; padding-right: 50px; padding-bottom: 50px;">
+            <button class="btn btn-primary w-50" onclick="downloadPDF()">Download PDF</button>
+            <button class="btn btn-primary w-50" onclick="downloadImage()">Download Image</button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

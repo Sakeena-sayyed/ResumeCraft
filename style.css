@@ -1,0 +1,75 @@
+body {
+  font-family: Arial;
+}
+
+#imageLine {
+  font-size: smaller;
+  color: rgb(107, 101, 101);
+}
+
+form {
+  margin: auto;
+}
+
+#templetePage {
+  width: 800px;
+  padding: 30px;
+}
+
+/* Simple */
+.template1 {
+  background: white;
+  color: black;
+}
+
+/* Advance */
+.template2 {
+  background: #f0f8ff;
+  border-left: 5px solid blue;
+}
+
+/* Pro */
+.template3 {
+  background: #2c3e50;
+  color: white;
+}
+
+#resume {
+  width: 190mm;
+  min-height: 290mm;
+  padding: 10px;
+}
+
+#resume p {
+  white-space: pre-wrap;
+}
+
+#pdfArea {
+  width: 200mm;
+  margin: 0 auto;
+  background: white;
+  padding: 10px;
+}
+
+.mt-4 {
+  margin-top: 0 !important;
+}
+
+#resume img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.section {
+  page-break-inside: avoid;
+  break-inside: avoid;
+  margin-bottom: 10px;
+}
+
+@media print {
+  .section {
+      page-break-inside: avoid;
+  }
+}
